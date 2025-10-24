@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "usuario_id": 1,
+        "nome": "Peito",
+        "exercicios": [
+            {
+                "nome": "Supino Reto",
+                "series": "3",
+                "repeticoes": "12"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "usuario_id": 2,
+        "nome": "upper lower",
+        "exercicios": []
+    },
+    {
+        "id": 3,
+        "nome": "peito",
+        "objetivo": "hipertrofia",
+        "exercicios": []
+    }
+]
