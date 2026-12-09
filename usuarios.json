@@ -1,14 +1,14 @@
 [
     {
         "id": 1,
-        "nome": "Arthur",
-        "idade": 19,
+        "nome": "Ana",
+        "idade": 24,
         "objetivo": "Hipertrofia"
     },
     {
         "id": 2,
-        "nome": "arthurv2",
-        "idade": 19,
-        "objetivo": "Ganho de massa muscular"
+        "nome": "Bruno",
+        "idade": 31,
+        "objetivo": "Emagrecimento"
     }
 ]

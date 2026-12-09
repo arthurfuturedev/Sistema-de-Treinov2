@@ -2,10 +2,20 @@
     {
         "id": 1,
         "usuario_id": 1,
-        "nome": "Peito",
+        "nome": "Treino A · Peito e tríceps",
         "exercicios": [
             {
-                "nome": "Supino Reto",
+                "nome": "Supino reto",
+                "series": "4",
+                "repeticoes": "10"
+            },
+            {
+                "nome": "Crucifixo",
+                "series": "3",
+                "repeticoes": "12"
+            },
+            {
+                "nome": "Tríceps corda",
                 "series": "3",
                 "repeticoes": "12"
             }
@@ -14,13 +24,23 @@
     {
         "id": 2,
         "usuario_id": 2,
-        "nome": "upper lower",
-        "exercicios": []
-    },
-    {
-        "id": 3,
-        "nome": "peito",
-        "objetivo": "hipertrofia",
-        "exercicios": []
+        "nome": "Treino B · Corpo inteiro",
+        "exercicios": [
+            {
+                "nome": "Agachamento",
+                "series": "3",
+                "repeticoes": "15"
+            },
+            {
+                "nome": "Remada baixa",
+                "series": "3",
+                "repeticoes": "12"
+            },
+            {
+                "nome": "Prancha",
+                "series": "3",
+                "repeticoes": "40 s"
+            }
+        ]
     }
 ]

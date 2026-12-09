@@ -137,12 +137,12 @@ def listar_treinos(treinos, usuarios):
     mapa_usuarios = {user['id']: user['nome'] for user in usuarios}
 
     for treino in treinos:
-        nome_usuario = mapa_usuarios.get(treino['usuario_id'], "Usuário Não Encontrado")
+        nome_usuario = mapa_usuarios.get(treino.get('usuario_id'), "Usuário Não Encontrado")
 
         print(f"\nID Treino: {treino['id']} | Nome: {treino['nome']}")
         print(f" -> Para Usuário: {nome_usuario}")
         print("   Exercícios:")
-        if treino['exercicios']:
+        if treino.get('exercicios'):
             for i, exercicio in enumerate(treino['exercicios'], 1):
                 print(f"     {i}. {exercicio['nome']} - {exercicio['series']} séries de {exercicio['repeticoes']}")
         else:
