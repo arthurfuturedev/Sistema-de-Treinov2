@@ -1,22 +1,26 @@
 # Sistema de Treinos
 
-Aplicação de terminal em Python para academias e personal trainers: cadastra alunos (nome, idade e objetivo) e monta fichas de treino com exercícios, séries e repetições, vinculadas a cada aluno.
+Aplicação de terminal em Python para academias e personal trainers, feita no primeiro ano da faculdade. Os dados ficam em arquivos JSON, então nada se perde ao fechar o programa.
 
-Os dados ficam salvos em arquivos JSON, então nada se perde ao fechar o programa.
+## Funcionalidades (versão atual, `sistema_treinos.py`)
 
-## Funcionalidades
+- **Exercícios:** cadastrar, listar, buscar por nome, editar e remover. Um exercício que está em uso em algum treino não pode ser apagado.
+- **Treinos:** montar fichas com exercícios do catálogo, definindo séries, repetições e carga; ver o relatório de um treino em tabela; editar e remover.
+- **Extras:** calculadora de IMC e um modo de execução que guia o treino exercício por exercício.
 
-- Cadastro e listagem de alunos.
-- Cadastro de treinos com quantos exercícios forem necessários, ligados ao aluno pelo `usuario_id` (como uma chave estrangeira).
-- Listagem de todos os treinos com o nome do aluno, usando um dicionário id → nome para não percorrer a lista de alunos a cada treino.
-- Validação de entrada numérica e persistência automática em `usuarios.json` e `treinos.json`.
+## Evolução
+
+| Versão | O que mudou |
+|---|---|
+| [`historico/Sistema_Treinov2.py`](historico/Sistema_Treinov2.py) | Primeira versão: cadastro de alunos e treinos ligados pelo id do aluno. |
+| [`sistema_treinos.py`](sistema_treinos.py) | Catálogo de exercícios reaproveitável, CRUD completo, relatório em tabela, checagem antes de remover, IMC e modo de execução do treino. |
 
 ## Como rodar
 
 Requer Python 3. Sem dependências externas.
 
 ```bash
-python Sistema_Treinov2.py
+python sistema_treinos.py
 ```
 
-Os arquivos JSON do repositório trazem dois alunos e dois treinos de exemplo.
+Os arquivos `exercicios.json` e `treinos.json` são criados na primeira execução.
